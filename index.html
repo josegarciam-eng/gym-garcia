@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Energy C.A.F — Inicio</title>
+  <link rel="stylesheet" href="../Estilos_principal/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <img src="../Photos/LOGO.jpeg" alt="logo">
+        <h1>Energy C.A.F</h1>
+      </div>
+      
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+        <nav>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#membresias">Membresías</a></li>
+         
+          <li id="nav-usuario"></li>
+        </ul>
+      </nav>
+    </div>
+     
+  <div id="menu-overlay" class="menu-overlay" aria-hidden="true"></div>
+
+ 
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <button class="close-menu" id="close-menu" aria-label="Cerrar menú">&times;</button>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#noticias">Noticias</a></li>
+      <li><a href="#membresias">Membresías</a></li>
+      <li><a href="cuenta.html">Mi cuenta</a></li>
+      <li><a href="login.html">Iniciar Sesión</a></li>
+    </ul>
+  </div>
+  </header>
+
+  <main class="container">
+
+   
+    <section id="inicio" class="welcome card">
+      <div class="content">
+        <h2>Transforma tu vida con Energy C.A.F</h2>
+        <p>Con nosotros, alcanzar tus metas nunca ha sido tan fácil. Únete a nuestra comunidad hoy.</p>
+        <a href="detalle.html?tipo=Mensual" class="btn btn-primary">ÚNETE AHORA</a>
+      </div>
+    </section>
+
+  
+    <section id="servicios" class="section card">
+      <h3>Nuestros Servicios</h3>
+      <div class="grid">
+        <a href="servicio-suplementos.html" class="col membership-option">
+          <h4>Tienda con Suplementos</h4>
+          <p class="small">Diferentes tipos de proteínas y suplementos de gran calidad.</p>
+        </a>
+        <a href="servicio-horario.html" class="col membership-option">
+          <h4>Horario Especializado</h4>
+          <p class="small">Separa tus clases especializadas, con ayuda de nuestro sistema de horarios.</p>
+        </a>
+        <a href="servicio-nutrición.html" class="col membership-option">
+          <h4>Bienestar y Nutrición</h4>
+          <p class="small">Consejos profesionales para una vida sana y equilibrada.</p>
+        </a>
+      </div>
+    </section>
+
+   
+    <section id="noticias" class="section card">
+      <h3>Noticias</h3>
+      <div id="noticias-container" class="grid"></div>
+    </section>
+
+    <section id="membresias" class="section card">
+      <h3>Membresías</h3>
+      <div class="grid">
+        <div class="col membership-option">
+          <h3>Membresía Anual</h3>
+          <p>Acceso completo a todos los servicios durante todo el año.</p>
+          <a href="detalle.html?tipo=Anual" class="btn btn-primary">Comprar Ahora</a>
+        </div>
+        <div class="col membership-option">
+          <h3>Membresía Trimestral</h3>
+          <p>Acceso completo a todos los servicios durante tres meses.</p>
+          <a href="detalle.html?tipo=Trimestral" class="btn btn-primary">Comprar Ahora</a>
+        </div>
+        <div class="col membership-option">
+          <h3>Membresía Mensual</h3>
+          <p>Acceso completo a todos los servicios durante un mes.</p>
+          <a href="detalle.html?tipo=Mensual" class="btn btn-primary">Comprar Ahora</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Energy C.A.F | POLÍTICA DE DERECHOS HUMANOS.</p>
+  </footer>
+
+ 
+  <script src="../Logica_principal/logica.js"></script>
+</body>
+</html>
